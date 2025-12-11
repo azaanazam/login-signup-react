@@ -1,0 +1,17 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.wel{
+    background-color:gold;
+    color: red;
+    display: inline;
+    margin-top: 400px;
+    font-size: 60px;
+}
+.wel1{
+    margin-left: 29%;
+    margin-top: 180px;
+
+}
